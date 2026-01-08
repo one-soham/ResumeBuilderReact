@@ -1,0 +1,166 @@
+:root {
+  --bg-page: #f5f7fa;
+  --card-bg: #ffffff;
+  --card-border: #e2e8f0;
+
+  --text-primary: #1f2937;
+  --text-secondary: #4b5563;
+
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+
+  --danger: #dc2626;
+  --danger-hover: #b91c1c;
+
+  --input-border: #cbd5e1;
+  --input-focus: #2563eb;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  margin-bottom: 3rem;
+  padding: 1.5rem;
+  min-width: 30vw;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr;
+  row-gap: 0.5rem;
+}
+
+label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+}
+
+input {
+  padding: 0.55rem 0.65rem;
+  border-radius: 8px;
+  border: 1px solid var(--input-border);
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+input:focus {
+  border-color: var(--input-focus);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.form-btns {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.form-btns button {
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.form-btns button[type="submit"] {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.form-btns button[type="submit"]:hover {
+  background: var(--primary-hover);
+}
+
+.form-btns button[type="button"] {
+  background: #e5e7eb;
+  color: var(--text-primary);
+}
+
+.form-btns button[type="button"]:hover {
+  background: #d1d5db;
+}
+
+.field-list-items {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.field-list-items li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fafb;
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+}
+
+.list-btns {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.list-btns button {
+  border: none;
+  border-radius: 6px;
+  padding: 0.25rem 0.55rem;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.edit-btn {
+  background: #e0e7ff;
+  color: #1e40af;
+}
+
+.edit-btn:hover {
+  background: #c7d2fe;
+}
+
+.delete-btn {
+  background: #fee2e2;
+  color: var(--danger);
+}
+
+.delete-btn:hover {
+  background: #fecaca;
+}
+
+#header-span {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#header-span > button {
+  background: var(--primary);
+  color: #ffffff;
+  height: 2rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+#header-span > button:hover {
+  background: var(--primary-hover);
+}
